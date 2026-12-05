@@ -1,0 +1,4 @@
+# ~/.Xdefaults # hint you probably need to delet this line of text
+
+xterm*background: #040610
+xterm*foreground: #bfbfff
