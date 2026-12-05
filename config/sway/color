@@ -1,0 +1,10 @@
+# ~/.config/sway/color
+
+#class                   border  backgr  text    indic    child_border
+client.focused           #ffff1a #ffff1a #ffff1a #bfbfff  #ffff1a
+client.focused_inactive  #bfbfff #bfbfff #bfbfff #bfbfff  #bfbfff
+client.unfocused         #bfbfff #bfbfff #bfbfff #bfbfff  #bfbfff
+client.urgent            #bfbfff #bfbfff #bfbfff #bfbfff  #bfbfff
+client.placeholder       #bfbfff #bfbfff #bfbfff #bfbfff  #bfbfff
+
+client.background        #bfbfff
