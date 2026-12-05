@@ -1,0 +1,21 @@
+configuration {
+  show-icons: false;
+  disable-history: true;
+  case-sensitive: false;
+
+  timeout {
+      action: "kb-cancel";
+      delay:  0;
+  }
+  filebrowser {
+      directories-first: true;
+      sorting-method:    "name";
+  }
+}
+
+entry {
+  placeholder: "";
+}
+
+@theme "theme"
+
