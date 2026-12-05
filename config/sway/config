@@ -1,0 +1,22 @@
+# ~/.config/sway/config
+
+include ./input
+include ./color
+
+#stuff
+  exec swaybg -m fill -i ~/wallpaper/angle.jpg
+
+  default_orientation auto
+  workspace_layout default
+
+  ##removes window nametag thing
+  default_border pixel 2
+  default_floating_border pixel 2
+
+  #gaps outer 10px
+  #gaps inner 5px
+  
+  gaps outer 0px
+  gaps inner 0px
+
+  focus_follows_mouse yes
