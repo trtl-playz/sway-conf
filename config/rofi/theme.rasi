@@ -1,0 +1,27 @@
+* { //everything
+  background-color: #040610;
+  text-color: #bfbfff;
+  padding: 3px;
+  margin: 1px;
+}
+
+window { //the whole box
+  border: 2px;
+  border-color: #ffff1a;
+}
+
+element { //the options
+  border: 2px;
+  border-color: #bfbfff;
+}
+
+inputbar { //the text bar
+  border: 2px;
+  border-color: #bfbfff;
+}
+
+element.selected.normal {
+  border: 2px;
+  border-color: #ffff1a;
+}
+
